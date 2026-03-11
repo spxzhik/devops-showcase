@@ -1,5 +1,14 @@
 # TODO App built with Flask and ReactJS
 
+# Fullstack Project (Backend + Frontend)
+
+**Important:** All backend and frontend code was written by **Remy349** and taken from their official repository.  
+
+I have only added **Docker support** and performed some experimental tests for learning purposes; the original project code remains unchanged.
+
+---
+
+
 This is an web app with the objective of being able to save your notes and have them stored in a database. The user is able to perform basic actions such as create, read, update and delete this data, a basic CRUD.
 
 ## Table of contents
